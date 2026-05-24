@@ -1,0 +1,8 @@
+opencv-python
+opencv-contrib-python
+torch
+torchvision
+numpy
+python-telegram-bot
+pillow
+scikit-image
